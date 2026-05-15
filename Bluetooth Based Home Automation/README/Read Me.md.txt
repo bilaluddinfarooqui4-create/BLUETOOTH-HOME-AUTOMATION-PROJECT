@@ -1,0 +1,137 @@
+# 🔵 Bluetooth-Based Home Automation System Using Arduino
+
+## 📌 Project Description
+This project demonstrates a *Bluetooth-based home automation system* that allows users to control home appliances such as lights or fans wirelessly using an *Android smartphone*.  
+An *Arduino microcontroller* receives commands from a *Bluetooth module (HC-05)* and controls appliances through a *relay module*.
+
+---
+
+## 🎯 Objectives
+- To design a low-cost home automation system  
+- To control electrical appliances wirelessly  
+- To understand Arduino-based embedded system design  
+- To implement Bluetooth serial communication  
+
+---
+
+## 🧠 Working Principle
+1. The user sends an ON/OFF command from a mobile phone using Bluetooth  
+2. The HC-05 Bluetooth module receives the command  
+3. Arduino reads and processes the received data  
+4. Arduino activates or deactivates the relay  
+5. The connected appliance turns ON or OFF  
+
+---
+
+## 🧱 Block Diagram
+
+Mobile Phone
+(Bluetooth App)
+│
+▼
+HC-05 Bluetooth
+│
+▼
+Arduino
+│
+▼
+Relay Module
+│
+▼
+Home Appliance
+
+
+---
+
+## 🔧 Components Required
+| Component | Quantity |
+|---------|----------|
+| Arduino UNO / Nano | 1 |
+| HC-05 Bluetooth Module | 1 |
+| Relay Module (5V) | 1 |
+| Jumper Wires | As required |
+| Bulb / Appliance | 1 |
+| Power Supply / USB Cable | 1 |
+
+---
+
+## 🔌 Circuit Connections
+
+### HC-05 to Arduino
+| HC-05 Pin | Arduino Pin |
+|----------|-------------|
+| VCC | 5V |
+| GND | GND |
+| TXD | D2 |
+| RXD | D3 |
+
+### Relay Module to Arduino
+| Relay Pin | Arduino Pin |
+|----------|-------------|
+| IN | D8 |
+| VCC | 5V |
+| GND | GND |
+
+---
+
+## 💻 Software & Tools Used
+- Arduino IDE  
+- Bluetooth Terminal App (Android)  
+- GitHub  
+
+---
+
+## 🧾 Arduino Code
+- Code is written in Arduino C/C++  
+- Stored in the /code folder  
+- Bluetooth commands used:  
+  - A → Device ON  
+  - a → Device OFF  
+
+---
+
+## ▶ How to Run the Project
+1. Upload the Arduino code using Arduino IDE  
+2. Power the Arduino and circuit  
+3. Pair the HC-05 Bluetooth module with mobile phone  
+4. Open Bluetooth terminal app  
+5. Send ON/OFF commands  
+
+---
+
+## 📊 Output / Result
+- Appliance turns ON when ON command is sent  
+- Appliance turns OFF when OFF command is sent  
+- Wireless control achieved successfully  
+
+---
+
+## ✅ Advantages
+- Low cost  
+- Easy to implement  
+- Wireless operation  
+- Expandable system  
+
+---
+
+## ⚠ Limitations
+- Limited Bluetooth range (~10 meters)  
+- No internet-based control  
+
+---
+
+## 🔮 Future Enhancements
+- Add Wi-Fi / IoT support  
+- Mobile app with GUI buttons  
+- Password-based security  
+- Voice control  
+
+---
+
+## 👨‍💻 Author
+*MOHAMMAD AMANULLAH*
+
+---
+
+## 📜 License
+This project is developed for *educational purposes only*.
